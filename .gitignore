@@ -1,0 +1,12 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Temporary renderer outputs
+*.tmp
+header-live-test.svg
+
+# Local previews (screenshots, GIFs, preview pages)
+preview/
+header-live-test.svg
