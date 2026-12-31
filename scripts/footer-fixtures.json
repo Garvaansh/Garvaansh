@@ -1,0 +1,65 @@
+{
+  "note": "Local footer activity fixtures only. No live GitHub data is fetched. State names match YourTomo src/state.ts VALID_STATES (checked 2026-12-31, knowprasad/YourTomo, MIT).",
+  "upstream_source": "https://github.com/knowprasad/YourTomo/blob/main/src/state.ts",
+  "upstream_states": [
+    "overheat",
+    "release",
+    "zoomies",
+    "sleeping",
+    "hibernating",
+    "sick",
+    "content",
+    "hungry",
+    "grumpy"
+  ],
+  "fixtures": {
+    "content": {
+      "upstream_state": "content",
+      "behavior": "playful",
+      "caption": "currently playing with yarn"
+    },
+    "idle": {
+      "upstream_state": "content",
+      "behavior": "playful",
+      "caption": "just hanging out"
+    },
+    "sleeping": {
+      "upstream_state": "sleeping",
+      "behavior": "sleep",
+      "caption": "napping between commits"
+    },
+    "zoomies": {
+      "upstream_state": "zoomies",
+      "behavior": "zoomies",
+      "caption": "zoomies - full speed ahead"
+    },
+    "hungry": {
+      "upstream_state": "hungry",
+      "behavior": "hungry",
+      "caption": "waiting for a fresh push"
+    },
+    "release": {
+      "upstream_state": "release",
+      "behavior": "celebrate",
+      "caption": "celebrating a release"
+    }
+  },
+  "upstream_fallbacks": {
+    "hibernating": {
+      "behavior": "sleep",
+      "caption": "hibernating - back soon"
+    },
+    "grumpy": {
+      "behavior": "hungry",
+      "caption": "grumpy - bowl is empty"
+    },
+    "sick": {
+      "behavior": "hungry",
+      "caption": "resting - taking it slow"
+    },
+    "overheat": {
+      "behavior": "hungry",
+      "caption": "overheated - cooling down"
+    }
+  }
+}
