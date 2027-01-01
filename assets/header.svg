@@ -83,8 +83,9 @@
 <path d="M593 67H853Q865 67 865 79V97H581V79Q581 67 593 67Z" fill="#281521"/>
 <circle cx="596" cy="82" r="4" fill="#AA4D88"/><circle cx="610" cy="82" r="4" fill="#6E2B4C"/><circle cx="624" cy="82" r="4" fill="#EAB8D2"/>
 <text x="851" y="86" font-size="11" fill="#BD9AB0" text-anchor="end" class="mono">~/pinned</text>
-<circle cx="599" cy="112" r="3" fill="#AA4D88"/><text x="614" y="116" fill="#D4ABC5" font-size="13" class="mono">Image_Viewer</text>
-<circle cx="599" cy="131" r="3" fill="#AA4D88"/><text x="614" y="135" fill="#D4ABC5" font-size="13" class="mono">portfolio</text>
+<circle cx="599" cy="112" r="3" fill="#AA4D88"/><text x="614" y="116" fill="#D4ABC5" font-size="13" class="mono">AlgoTrack</text>
+<circle cx="599" cy="131" r="3" fill="#AA4D88"/><text x="614" y="135" fill="#D4ABC5" font-size="13" class="mono">Image_Viewer</text>
+<circle cx="599" cy="150" r="3" fill="#AA4D88"/><text x="614" y="154" fill="#D4ABC5" font-size="13" class="mono">portfolio</text>
 
 <g id="cat-orange" class="motion" transform="translate(749 32) scale(3)" shape-rendering="crispEdges" aria-hidden="true">
 <g transform="translate(0 14)"><g><animateTransform attributeName="transform" type="scale" values="1 1;1 .94;1 1" keyTimes="0;0.5;1" dur="3.2s" repeatCount="indefinite"/><g transform="translate(0 -14)">
